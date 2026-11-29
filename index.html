@@ -3,18 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cloud 9 Pilates</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Cloud 9 Pilates | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 
-  <!-- Header -->
-  <header>
-    <a href="index.html" class="logo">Cloud 9</a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
+  <!-- ========== NAVBAR ========== -->
+  <header id="header">
+    <nav class="container">
+      <a href="index.html" class="logo" aria-label="Cloud 9 Pilates – home">
+        <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                fill="none" stroke="#4A7C59" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">CLOUD 9</span>
+          <span class="logo-tagline">PILATES STUDIO</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="classes.html">Classes</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -22,66 +40,206 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- ========== HERO ========== -->
     <section class="hero">
-      <h1>Welcome to Cloud 9 Pilates</h1>
-      <p>Build strength, improve flexibility and find your calm.</p>
-      <a href="classes.html" class="button">See our classes</a>
+      <div class="container">
+        <svg class="hero-cloud" viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                fill="none" stroke="#4A7C59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p class="eyebrow">Welcome to Cloud 9</p>
+        <h1>Move, breathe and feel<br><span>on cloud nine</span></h1>
+        <p>Mat and reformer Pilates classes for every level. Build a stronger core, better posture and a calmer mind in a light, friendly studio.</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn">Book a free class</a>
+          <a href="classes.html" class="btn btn-outline">See our classes</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Benefits -->
+    <!-- ========== BENEFITS ========== -->
     <section class="benefits">
-      <h2>Why Pilates?</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Core strength</h3>
-          <p>Strengthen your abdominal and back muscles to support your spine.</p>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why Pilates</p>
+          <h2>Good for your body and mind</h2>
         </div>
-        <div class="card">
-          <h3>Flexibility</h3>
-          <p>Stretch and lengthen your muscles with smooth, controlled movements.</p>
-        </div>
-        <div class="card">
-          <h3>Calm mind</h3>
-          <p>Focused breathing helps reduce stress and improve concentration.</p>
+
+        <div class="benefits-grid">
+          <div class="benefit reveal">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M8 6h8M7 12h10M8 18h8"/></svg>
+            </div>
+            <h3>Stronger core</h3>
+            <p>Train the deep muscles that support your back and belly.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v8M8 22l4-7 4 7M7 11h10"/></svg>
+            </div>
+            <h3>Better posture</h3>
+            <p>Stand taller and feel less tension in your neck and shoulders.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c3-6 6-6 9 0s6 6 9 0"/></svg>
+            </div>
+            <h3>More flexibility</h3>
+            <p>Gentle, controlled movements that help your joints move freely.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h11a4 4 0 0 0 .5-8 6 6 0 0 0-11.4-1A4.5 4.5 0 0 0 6 18z"/></svg>
+            </div>
+            <h3>Calmer mind</h3>
+            <p>Focus on your breath and leave the stress of the day behind.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Classes -->
-    <section class="classes">
-      <h2>Our classes</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Beginner Mat</h3>
-          <p>Learn the basics of Pilates at a comfortable pace.</p>
-          <p>45 min · Monday &amp; Wednesday</p>
+    <!-- ========== CLASSES ========== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our classes</p>
+          <h2>Find the class for you</h2>
+          <p>From your very first session to advanced training, there is a class that fits.</p>
         </div>
-        <div class="card">
-          <h3>Reformer</h3>
-          <p>Use the reformer machine for a full-body workout.</p>
-          <p>50 min · Tuesday &amp; Thursday</p>
-        </div>
-        <div class="card">
-          <h3>Stretch &amp; Relax</h3>
-          <p>A gentle class focused on mobility and recovery.</p>
-          <p>40 min · Saturday</p>
+
+        <div class="classes-grid">
+          <div class="class-card reveal">
+            <div class="class-image">MAT</div>
+            <div class="class-body">
+              <h3>Mat Pilates</h3>
+              <p>Classic Pilates on the mat using your own body weight. Perfect for beginners.</p>
+              <div class="class-meta"><span>45 min</span><span>All levels</span></div>
+            </div>
+          </div>
+          <div class="class-card reveal">
+            <div class="class-image">REFORMER</div>
+            <div class="class-body">
+              <h3>Reformer Pilates</h3>
+              <p>Work with the reformer machine and its springs for extra resistance and support.</p>
+              <div class="class-meta"><span>50 min</span><span>Intermediate</span></div>
+            </div>
+          </div>
+          <div class="class-card reveal">
+            <div class="class-image">STRETCH</div>
+            <div class="class-body">
+              <h3>Stretch &amp; Relax</h3>
+              <p>A slow class of stretching and breathing to release tension and recover.</p>
+              <div class="class-meta"><span>40 min</span><span>All levels</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Call to action -->
+    <!-- ========== STATS ========== -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><div class="stat-number" data-target="350">0</div><p>Happy members</p></div>
+        <div><div class="stat-number" data-target="25">0</div><p>Classes each week</p></div>
+        <div><div class="stat-number" data-target="6">0</div><p>Instructors</p></div>
+        <div><div class="stat-number" data-target="10">0</div><p>Max people per class</p></div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Membership</p>
+          <h2>Simple prices</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <h3>Single class</h3>
+            <div class="price">€10</div>
+            <p>Try one class at a time</p>
+            <ul>
+              <li>Any mat class</li>
+              <li>Mat and equipment included</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">Choose</a>
+          </div>
+          <div class="price-card featured reveal">
+            <h3>Monthly</h3>
+            <div class="price">€60 <span>/ month</span></div>
+            <p>Our most popular plan</p>
+            <ul>
+              <li>Unlimited mat classes</li>
+              <li>4 reformer classes</li>
+              <li>Free first week</li>
+            </ul>
+            <a href="contact.html" class="btn">Choose</a>
+          </div>
+          <div class="price-card reveal">
+            <h3>10-class pass</h3>
+            <div class="price">€85</div>
+            <p>Use it whenever you want</p>
+            <ul>
+              <li>Mat or reformer</li>
+              <li>Valid for 3 months</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline">Choose</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
     <section class="cta">
-      <h2>Your first class is free</h2>
-      <p>Come and try Pilates with us at Cloud 9.</p>
-      <a href="contact.html" class="button">Book now</a>
+      <div class="container reveal">
+        <h2>Ready to feel on cloud nine?</h2>
+        <p>Your first class is free. Come and see what Pilates can do for you.</p>
+        <a href="contact.html" class="btn">Book a free class</a>
+      </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- ========== FOOTER ========== -->
   <footer>
-    <p>&copy; 2026 Cloud 9 Pilates</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Cloud 9 Pilates – home">
+            <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                    fill="none" stroke="#A9C8B2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">
+              <span class="logo-name">CLOUD 9</span>
+              <span class="logo-tagline">PILATES STUDIO</span>
+            </span>
+          </a>
+          <p>Mindful movement for every body.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>Rruga Example 12</li>
+            <li>Pejë, Kosovo</li>
+            <li>hello@cloud9pilates.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Cloud 9 Pilates. All rights reserved.</p>
+    </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
