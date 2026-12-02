@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud 9 Pilates | Classes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/classes.css">
+</head>
+<body>
+
+
+  <header id="header">
+    <nav class="container">
+      <a href="index.html" class="logo" aria-label="Cloud 9 Pilates – home">
+        <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                fill="none" stroke="#4A7C59" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">CLOUD 9</span>
+          <span class="logo-tagline">PILATES STUDIO</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html" class="active">Classes</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   
+    <section class="hero">
+      <div class="container">
+        <svg class="hero-cloud" viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                fill="none" stroke="#4A7C59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p class="eyebrow">Our classes</p>
+        <h1>Find the class that<br><span>feels right for you</span></h1>
+        <p>Small groups, friendly instructors and a class for every level, from your very first session to advanced training.</p>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All classes</button>
+          <button class="filter-btn" data-filter="mat">Mat</button>
+          <button class="filter-btn" data-filter="reformer">Reformer</button>
+          <button class="filter-btn" data-filter="relax">Relax</button>
+        </div>
+
+        <div class="class-list">
+          <article class="class-item" data-type="mat">
+            <div class="class-top mat">
+              <span class="tag">Mat</span>
+              <h3>Mat Basics</h3>
+            </div>
+            <div class="class-info">
+              <p>Learn the core Pilates movements on the mat. The perfect place to start.</p>
+              <ul class="details">
+                <li><strong>Level</strong> Beginner</li>
+                <li><strong>Time</strong> 45 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i></i><i></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+
+          <article class="class-item" data-type="mat">
+            <div class="class-top mat">
+              <span class="tag">Mat</span>
+              <h3>Core Power</h3>
+            </div>
+            <div class="class-info">
+              <p>A stronger mat class focused on your abs, back and balance.</p>
+              <ul class="details">
+                <li><strong>Level</strong> Intermediate</li>
+                <li><strong>Time</strong> 50 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i class="on"></i><i></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+
+          <article class="class-item" data-type="reformer">
+            <div class="class-top reformer">
+              <span class="tag">Reformer</span>
+              <h3>Reformer Intro</h3>
+            </div>
+            <div class="class-info">
+              <p>Get to know the reformer machine step by step with lots of guidance.</p>
+              <ul class="details">
+                <li><strong>Level</strong> Beginner</li>
+                <li><strong>Time</strong> 50 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i></i><i></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+
+          <article class="class-item" data-type="reformer">
+            <div class="class-top reformer">
+              <span class="tag">Reformer</span>
+              <h3>Reformer Flow</h3>
+            </div>
+            <div class="class-info">
+              <p>A full-body reformer workout with smooth, flowing sequences.</p>
+              <ul class="details">
+                <li><strong>Level</strong> Advanced</li>
+                <li><strong>Time</strong> 55 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+
+          <article class="class-item" data-type="relax">
+            <div class="class-top relax">
+              <span class="tag">Relax</span>
+              <h3>Stretch &amp; Relax</h3>
+            </div>
+            <div class="class-info">
+              <p>Slow stretching and breathing to release tension and recover.</p>
+              <ul class="details">
+                <li><strong>Level</strong> All levels</li>
+                <li><strong>Time</strong> 40 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i></i><i></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+
+          <article class="class-item" data-type="relax">
+            <div class="class-top relax">
+              <span class="tag">Relax</span>
+              <h3>Prenatal Pilates</h3>
+            </div>
+            <div class="class-info">
+              <p>Gentle, safe exercises for every stage of pregnancy.</p>
+              <ul class="details">
+                <li><strong>Level</strong> All levels</li>
+                <li><strong>Time</strong> 45 min</li>
+                <li><strong>Intensity</strong> <span class="dots"><i class="on"></i><i></i><i></i></span></li>
+              </ul>
+              <a href="contact.html" class="btn">Book this class</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Not sure where to start?</p>
+          <h2>Choose your level</h2>
+        </div>
+
+        <div class="levels-grid">
+          <div class="level-card reveal">
+            <span class="level-num">1</span>
+            <h3>Beginner</h3>
+            <p>New to Pilates? Start with Mat Basics or Reformer Intro to learn the basics safely.</p>
+          </div>
+          <div class="level-card reveal">
+            <span class="level-num">2</span>
+            <h3>Intermediate</h3>
+            <p>You know the moves and want more challenge. Try Core Power.</p>
+          </div>
+          <div class="level-card reveal">
+            <span class="level-num">3</span>
+            <h3>Advanced</h3>
+            <p>Ready to push yourself? Reformer Flow is our strongest class.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cta">
+      <div class="container reveal">
+        <h2>Try your first class for free</h2>
+        <p>Pick a class, book a spot and come see how good Pilates can feel.</p>
+        <a href="schedule.html" class="btn">See the schedule</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Cloud 9 Pilates – home">
+            <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                    fill="none" stroke="#A9C8B2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">
+              <span class="logo-name">CLOUD 9</span>
+              <span class="logo-tagline">PILATES STUDIO</span>
+            </span>
+          </a>
+          <p>Mindful movement for every body.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>Rruga Example 12</li>
+            <li>Vushtrri, Kosovo</li>
+            <li>hello@cloud9pilates.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Cloud 9 Pilates. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="classes.js"></script>
+</body>
+</html>
