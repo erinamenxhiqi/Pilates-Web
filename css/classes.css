@@ -1,4 +1,3 @@
-/* ========== FILTER BUTTONS ========== */
 .filter-bar {
   display: flex;
   justify-content: center;
@@ -134,4 +133,145 @@
 
 @media (max-width: 600px) {
   .class-list { grid-template-columns: 1fr; }
+}
+
+/* Each card: a green layer on top so the white text stays readable, then the photo */
+.class-list .class-item .class-top.photo-mat-basics {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/mat-basics.jpg") center / cover;
+}
+
+.class-list .class-item .class-top.photo-core-power {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/core-power.jpg") center / cover;
+}
+
+.class-list .class-item .class-top.photo-reformer-intro {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/reformer-intro.jpg") center / cover;
+}
+
+.class-list .class-item .class-top.photo-reformer-flow {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/reformer-flow.jpg") center / cover;
+}
+
+.class-list .class-item .class-top.photo-stretch-relax {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/stretch-relax.jpg") center / cover;
+}
+
+.class-list .class-item .class-top.photo-prenatal {
+  background:
+    linear-gradient(180deg, rgba(47, 93, 58, 0.25) 0%, rgba(47, 93, 58, 0.85) 100%),
+    url("../images/prenatal.jpg") center / cover;
+}
+
+
+.classes-hero {
+  padding: 80px 0 90px;
+  background: #FAF8F4;
+}
+
+.classes-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.classes-hero-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #4A7C59;
+  margin-bottom: 12px;
+}
+
+.classes-hero-text h1 {
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  line-height: 1.2;
+  margin-bottom: 18px;
+  color: #22302A;
+}
+.classes-hero-text h1 span { color: #4A7C59; }
+
+.classes-hero-text > p {
+  font-size: 1.1rem;
+  color: #5F6B64;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+
+.hero-facts {
+  display: flex;
+  gap: 34px;
+  margin-bottom: 34px;
+  padding-top: 24px;
+  border-top: 1px solid #DCE9DF;
+}
+.hero-facts strong {
+  display: block;
+  font-size: 1.8rem;
+  color: #2F5D3A;
+  line-height: 1.1;
+}
+.hero-facts span { font-size: 0.9rem; color: #5F6B64; }
+
+.classes-hero-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background: #4A7C59;
+  color: #FFFFFF;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.3s;
+}
+.classes-hero-btn:hover { background: #2F5D3A; transform: translateY(-2px); }
+
+/* Photo collage: one big photo + two small ones */
+.collage {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  height: 440px;
+}
+
+.collage-img {
+  border-radius: 24px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 14px 30px rgba(34, 48, 42, 0.12);
+}
+
+.collage-img.big {
+  grid-row: span 2;
+  background-image: url("../images/core-power.jpg");
+}
+.collage-img.small-top {
+  background-image: url("../images/reformer-intro.jpg");
+}
+.collage-img.small-bottom {
+  background-image: url("../images/stretch-relax.jpg");
+}
+
+/* Stop just below the sticky menu when the button scrolls down */
+#classList { scroll-margin-top: 200px; }
+
+@media (max-width: 900px) {
+  .classes-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .collage { height: 320px; }
+}
+
+@media (max-width: 500px) {
+  .hero-facts { gap: 20px; }
+  .hero-facts strong { font-size: 1.4rem; }
 }

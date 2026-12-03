@@ -261,3 +261,122 @@
     gap: 0;
   }
 }
+/* ========== CONTACT TOP ========== */
+.contact-top {
+  padding: 80px 0;
+  background: #FAF8F4;
+}
+
+.contact-top-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contact-top-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #4A7C59;
+  margin-bottom: 12px;
+}
+
+.contact-top-text h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  line-height: 1.2;
+  color: #22302A;
+  margin-bottom: 18px;
+}
+.contact-top-text h1 span { color: #4A7C59; }
+
+.contact-top-text > p {
+  font-size: 1.1rem;
+  color: #5F6B64;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.quick-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: 2px solid #DCE9DF;
+  background: #FFFFFF;
+  color: #2F5D3A;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.quick-link svg { width: 20px; height: 20px; }
+.quick-link:hover {
+  background: #4A7C59;
+  border-color: #4A7C59;
+  color: #FFFFFF;
+}
+
+/* Green "first class free" card */
+.free-class-card {
+  background: #2F5D3A;
+  border-radius: 28px;
+  padding: 40px 36px;
+  box-shadow: 0 20px 40px rgba(34, 48, 42, 0.15);
+}
+
+.free-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #A9C8B2;
+  margin-bottom: 8px;
+}
+
+.free-class-card h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+.free-class-card > p {
+  color: #DCE9DF;
+  margin-bottom: 20px;
+}
+
+.free-class-card ul { list-style: none; }
+
+.free-class-card li {
+  position: relative;
+  padding: 8px 0 8px 30px;
+  color: #FFFFFF;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Small tick before each line */
+.free-class-card li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 14px;
+  width: 12px;
+  height: 7px;
+  border-left: 2px solid #A9C8B2;
+  border-bottom: 2px solid #A9C8B2;
+  transform: rotate(-45deg);
+}
+
+/* Leave space under the sticky menu when "Write a message" scrolls down */
+#contactForm { scroll-margin-top: 160px; }
+
+@media (max-width: 900px) {
+  .contact-top-grid { grid-template-columns: 1fr; gap: 40px; }
+}

@@ -323,7 +323,7 @@ footer p { color: #AEB8B2; }
   padding: 130px 0;
   background:
     linear-gradient(90deg, rgba(34, 48, 42, 0.88) 0%, rgba(47, 93, 58, 0.65) 55%, rgba(47, 93, 58, 0.25) 100%),
-    url("https://i0.wp.com/wallpilates.com/wp-content/uploads/2024/01/wall_pilates_for_joint_health-min.png?resize=634%2C362&ssl=1");
+    url("../images/about-top.png");
   background-size: cover;
   background-position: center;
 }
@@ -430,19 +430,19 @@ footer p { color: #AEB8B2; }
 
 /*TEAM PHOTOS  */
 .classes-grid .class-card .class-image.photo-edina {
-  background-image: url("https://i.pinimg.com/1200x/0e/24/12/0e2412de67a8fb7e7a346fb72dddf481.jpg");
+  background-image: url("../images/edina.jpg");
   background-size: cover;
   background-position: center center;
 }
 
 .classes-grid .class-card .class-image.photo-erina {
-  background-image: url("https://i.pinimg.com/1200x/40/3b/81/403b816a08eb70500bfa5c4a16f965c3.jpg");
+  background-image: url("../images/erina.jpg");
   background-size: cover;
   background-position: center center;
 }
 
 .classes-grid .class-card .class-image.photo-elza {
-  background-image: url("https://i.pinimg.com/1200x/a8/2c/c6/a82cc6d6816b66593906873669d7b093.jpg");
+  background-image: url("../images/elza.jpg");
   background-size: cover;
   background-position: center 75%;
 }

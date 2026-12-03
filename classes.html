@@ -42,15 +42,28 @@
 
   <main>
    
-    <section class="hero">
-      <div class="container">
-        <svg class="hero-cloud" viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
-                fill="none" stroke="#4A7C59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <p class="eyebrow">Our classes</p>
-        <h1>Find the class that<br><span>feels right for you</span></h1>
-        <p>Small groups, friendly instructors and a class for every level, from your very first session to advanced training.</p>
+
+    <section class="classes-hero">
+      <div class="container classes-hero-grid">
+        <div class="classes-hero-text">
+          <p class="classes-hero-label">Our classes</p>
+          <h1>Find the class that <span>feels right for you</span></h1>
+          <p>Small groups, friendly instructors and a class for every level, from your very first session to advanced training.</p>
+
+          <div class="hero-facts">
+            <div><strong>6</strong><span>class types</span></div>
+            <div><strong>10</strong><span>people max</span></div>
+            <div><strong>40–55</strong><span>minutes</span></div>
+          </div>
+
+          <a href="#classList" class="classes-hero-btn">See all classes</a>
+        </div>
+
+        <div class="collage" aria-hidden="true">
+          <div class="collage-img big"></div>
+          <div class="collage-img small-top"></div>
+          <div class="collage-img small-bottom"></div>
+        </div>
       </div>
     </section>
 
@@ -63,9 +76,9 @@
           <button class="filter-btn" data-filter="relax">Relax</button>
         </div>
 
-        <div class="class-list">
+        <div class="class-list" id="classList">
           <article class="class-item" data-type="mat">
-            <div class="class-top mat">
+            <div class="class-top mat photo-mat-basics">
               <span class="tag">Mat</span>
               <h3>Mat Basics</h3>
             </div>
@@ -81,7 +94,7 @@
           </article>
 
           <article class="class-item" data-type="mat">
-            <div class="class-top mat">
+            <div class="class-top mat photo-core-power">
               <span class="tag">Mat</span>
               <h3>Core Power</h3>
             </div>
@@ -97,7 +110,7 @@
           </article>
 
           <article class="class-item" data-type="reformer">
-            <div class="class-top reformer">
+            <div class="class-top reformer photo-reformer-intro">
               <span class="tag">Reformer</span>
               <h3>Reformer Intro</h3>
             </div>
@@ -113,7 +126,7 @@
           </article>
 
           <article class="class-item" data-type="reformer">
-            <div class="class-top reformer">
+            <div class="class-top reformer photo-reformer-flow">
               <span class="tag">Reformer</span>
               <h3>Reformer Flow</h3>
             </div>
@@ -129,7 +142,7 @@
           </article>
 
           <article class="class-item" data-type="relax">
-            <div class="class-top relax">
+            <div class="class-top relax photo-stretch-relax">
               <span class="tag">Relax</span>
               <h3>Stretch &amp; Relax</h3>
             </div>
@@ -145,7 +158,7 @@
           </article>
 
           <article class="class-item" data-type="relax">
-            <div class="class-top relax">
+            <div class="class-top relax photo-prenatal">
               <span class="tag">Relax</span>
               <h3>Prenatal Pilates</h3>
             </div>
@@ -240,7 +253,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
-  <script src="classes.js"></script>
+  <script src="js/classes.js"></script>
 </body>
 </html>
