@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud 9 Pilates | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="header">
+    <nav class="container">
+      <a href="index.html" class="logo" aria-label="Cloud 9 Pilates home">
+        <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                fill="none" stroke="#4A7C59" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">CLOUD 9</span>
+          <span class="logo-tagline">PILATES STUDIO</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!--forma-->
+    <section class="contact-section">
+      <div class="container contact-grid">
+
+        <!-- Form -->
+        <div class="form-card">
+          <h2>Send a message</h2>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" placeholder="Your name">
+                <small class="error"></small>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com">
+                <small class="error"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                <input type="tel" id="phone" placeholder="+383 4X XXX XXX">
+                <small class="error"></small>
+              </div>
+              <div class="field">
+                <label for="classType">Interested in</label>
+                <select id="classType">
+                  <option value="">Choose a class</option>
+                  <option value="mat">Mat Pilates</option>
+                  <option value="reformer">Reformer Pilates</option>
+                  <option value="relax">Stretch &amp; Relax</option>
+                  <option value="prenatal">Prenatal Pilates</option>
+                  <option value="other">Just a question</option>
+                </select>
+                <small class="error"></small>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell us a little about yourself or ask us anything"></textarea>
+              <small class="error"></small>
+            </div>
+
+            <label class="checkbox">
+              <input type="checkbox" id="freeClass">
+              <span>Yes, I want to book my free first class</span>
+            </label>
+
+            <button type="submit" class="submit-btn">Send message</button>
+          </form>
+
+          <!-- Shown after the form is sent -->
+          <div class="success" id="successBox" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="#4A7C59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3 3 7-7"/></svg>
+            <h3>Thank you, <span id="successName"></span>!</h3>
+            <p>Your message has been sent. We will contact you soon.</p>
+            <button type="button" class="another-btn" id="sendAnother">Send another message</button>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="info-column">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <div>
+              <h3>Visit us</h3>
+              <p>Rruga Muharrem Fejza 12<br>Prishtina, Kosova</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            </div>
+            <div>
+              <h3>Call us</h3>
+              <p><a href="tel:+38344000000">+383 44 000 000</a></p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2F5D3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </div>
+            <div>
+              <h3>Email us</h3>
+              <p><a href="mailto:hello@cloud9pilates.com">hello@cloud9pilates.com</a></p>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <h3>Opening hours</h3>
+            <ul>
+              <li><span>Monday – Friday</span><span>07:00 – 21:00</span></li>
+              <li><span>Saturday</span><span>08:00 – 18:00</span></li>
+              <li><span>Sunday</span><span>09:00 – 14:00</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Harta-->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-head">
+          <p class="eyebrow">Find us</p>
+          <h2>In the heart of Prishtina</h2>
+        </div>
+        <!-- Google Maps: to change the place, edit the address after q= in the link -->
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=Rruga+Muharrem+Fejza+12,+Prishtina,+Kosovo&output=embed"
+            title="Map showing Cloud 9 Pilates on Rruga Muharrem Fejza 12, Prishtina"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Cloud 9 Pilates home">
+            <svg viewBox="0 0 200 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M14 78 H70 M70 78 H132 A20 20 0 0 0 134 38 A28 28 0 0 0 82 32 A22 22 0 0 0 70 78 M132 78 H186"
+                    fill="none" stroke="#A9C8B2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">
+              <span class="logo-name">CLOUD 9</span>
+              <span class="logo-tagline">PILATES STUDIO</span>
+            </span>
+          </a>
+          <p>Mindful movement for every body.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit us</h4>
+          <ul>
+            <li>Rruga Muharrem Fejza 12</li>
+            <li>Prishtina, Kosova</li>
+            <li>hello@cloud9pilates.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Cloud 9 Pilates. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
