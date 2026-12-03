@@ -318,3 +318,131 @@ footer p { color: #AEB8B2; }
   .footer-grid { grid-template-columns: 1fr; }
   .principles-grid { grid-template-columns: 1fr; }
 }
+/* ABOUT TOP (photo behind the text)*/
+.about-hero {
+  padding: 130px 0;
+  background:
+    linear-gradient(90deg, rgba(34, 48, 42, 0.88) 0%, rgba(47, 93, 58, 0.65) 55%, rgba(47, 93, 58, 0.25) 100%),
+    url("https://i0.wp.com/wallpilates.com/wp-content/uploads/2024/01/wall_pilates_for_joint_health-min.png?resize=634%2C362&ssl=1");
+  background-size: cover;
+  background-position: center;
+}
+
+.about-hero-text { max-width: 600px; }
+
+.about-hero-text .eyebrow { color: #A9C8B2; }
+
+.about-hero-text h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+.about-hero-text h1 span { color: #A9C8B2; }
+
+.about-hero-text > p {
+  font-size: 1.1rem;
+  margin-bottom: 32px;
+  color: #DCE9DF;
+}
+
+.about-hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.about-hero .btn-outline {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+.about-hero .btn-outline:hover {
+  background: #FFFFFF;
+  color: #2F5D3A;
+}
+
+@media (max-width: 700px) {
+  .about-hero { padding: 90px 0; }
+}
+
+/* OUR STORY (text only)  */
+.story-single {
+  max-width: 760px;
+  text-align: center;
+}
+.story-single .story-text p { margin-bottom: 16px; }
+
+/* PRINCIPLES (simple list)  */
+.principles-simple {
+  padding: 110px 0;
+  background: #FAF8F4;
+}
+
+.p-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.p-intro {
+  position: sticky;
+  top: 120px;
+}
+.p-intro h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 14px; }
+.p-intro p { max-width: 340px; }
+
+.p-list {
+  list-style: none;
+  border-top: 1px solid #DCE9DF;
+}
+
+.p-row {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  column-gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid #DCE9DF;
+}
+
+.p-no {
+  grid-row: span 2;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #A9C8B2;
+  padding-top: 6px;
+  transition: color 0.3s;
+}
+
+.p-row h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.p-row p { color: #5F6B64; }
+
+.p-row:hover .p-no { color: #4A7C59; }
+.p-row:hover h3 { color: #4A7C59; transform: translateX(6px); }
+
+@media (max-width: 900px) {
+  .p-layout { grid-template-columns: 1fr; gap: 40px; }
+  .p-intro { position: static; }
+}
+
+/*TEAM PHOTOS  */
+.classes-grid .class-card .class-image.photo-edina {
+  background-image: url("https://i.pinimg.com/1200x/0e/24/12/0e2412de67a8fb7e7a346fb72dddf481.jpg");
+  background-size: cover;
+  background-position: center center;
+}
+
+.classes-grid .class-card .class-image.photo-erina {
+  background-image: url("https://i.pinimg.com/1200x/40/3b/81/403b816a08eb70500bfa5c4a16f965c3.jpg");
+  background-size: cover;
+  background-position: center center;
+}
+
+.classes-grid .class-card .class-image.photo-elza {
+  background-image: url("https://i.pinimg.com/1200x/a8/2c/c6/a82cc6d6816b66593906873669d7b093.jpg");
+  background-size: cover;
+  background-position: center 75%;
+}
