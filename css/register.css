@@ -1,0 +1,125 @@
+.register-section {
+  position: relative;
+  overflow: hidden;
+  padding: 70px 0 100px;
+  background: #DCE9DF;
+}
+
+.register-section::before,
+.register-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+}
+.register-section::before { width: 420px; height: 420px; top: -140px; left: -120px; }
+.register-section::after { width: 320px; height: 320px; bottom: -120px; right: -80px; }
+
+
+.register-card {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 44px 44px 36px;
+  background: #FFFFFF;
+  border-radius: 28px;
+  box-shadow: 0 24px 50px rgba(34, 48, 42, 0.12);
+}
+
+.register-head {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-head h1 {
+  font-size: clamp(2rem, 4vw, 2.4rem);
+  line-height: 1.2;
+  color: #22302A;
+  margin-bottom: 6px;
+}
+
+.register-head .auth-sub { margin-bottom: 0; }
+
+
+.register-row {
+  display: flex;
+  gap: 18px;
+}
+
+.register-row .field { flex: 1; min-width: 0; }
+
+
+.radio-field {
+  border: none;
+  padding: 0;
+}
+
+.radio-field legend {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #22302A;
+  margin-bottom: 8px;
+}
+
+.pill-group {
+  display: flex;
+  gap: 10px;
+}
+
+.pill {
+  flex: 1;
+  cursor: pointer;
+}
+
+
+.pill input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.pill span {
+  display: block;
+  padding: 12px 0;
+  text-align: center;
+  border: 2px solid #DCE9DF;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #2F5D3A;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.pill:hover span { border-color: #4A7C59; }
+
+
+.pill input:checked + span {
+  background: #4A7C59;
+  border-color: #4A7C59;
+  color: #FFFFFF;
+}
+
+
+.pill input:focus-visible + span {
+  outline: 3px solid #A9C8B2;
+  outline-offset: 2px;
+}
+
+.radio-field.invalid .pill span { border-color: #C0453A; }
+
+
+.field .checkbox + .checkbox { margin-top: 10px; }
+
+@media (max-width: 600px) {
+  .register-card { padding: 32px 22px 28px; }
+  .register-row { flex-direction: column; gap: 0; }
+}
+
+html.dark .register-section { background: #121A15; }
+html.dark .register-section::before,
+html.dark .register-section::after { background: rgba(143, 194, 160, 0.06); }
+html.dark .register-card { background: #1E2823; }
+html.dark .radio-field legend { color: #E8EFEA; }
+html.dark .pill span { border-color: #2E3D34; color: #8FC2A0; }
+html.dark .pill input:checked + span { background: #4A7C59; border-color: #4A7C59; color: #FFFFFF; }
