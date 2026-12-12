@@ -24,6 +24,19 @@ window.onscroll = function () {
 document.getElementById("year").innerHTML = new Date().getFullYear();
 
 
+// ===== Regex patterns used to check the form =====
+
+// Name: only letters (also ë, ç and other accents), spaces, - and ', at least 2 characters
+let namePattern = /^[A-Za-zÀ-ž\s'-]{2,}$/;
+
+// Email: some text, then @, then some text, a dot and at least 2 letters (like .com or .net)
+let emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+
+// Kosovo mobile number: starts with +383 or 0, then 4, then 7 more digits
+// Examples that pass: +38344123456, 044123456
+let phonePattern = /^(\+383|0)4[0-9]{7}$/;
+
+
 // ===== 4. Contact form =====
 let form = document.getElementById("contactForm");
 let successBox = document.getElementById("successBox");
@@ -51,26 +64,28 @@ form.onsubmit = function (event) {
 
   let isValid = true;
 
-  // Name: at least 2 letters
-  if (name.value.trim().length < 2) {
-    showError(name, "Please enter your name.");
+  // Name: checked with namePattern
+  if (!namePattern.test(name.value.trim())) {
+    showError(name, "Please enter your name using letters only.");
     isValid = false;
   } else {
     clearError(name);
   }
 
-  // Email: must have @ and a dot after it
-  let emailText = email.value.trim();
-  if (emailText.indexOf("@") < 1 || emailText.lastIndexOf(".") < emailText.indexOf("@") + 2) {
+  // Email: checked with emailPattern
+  if (!emailPattern.test(email.value.trim())) {
     showError(email, "Please enter a valid email address.");
     isValid = false;
   } else {
     clearError(email);
   }
 
-  // Phone: optional, but if filled in it must be at least 6 characters
-  if (phone.value.trim() !== "" && phone.value.trim().length < 6) {
-    showError(phone, "Please enter a valid phone number.");
+  // Phone: optional. First remove all spaces with a regex (/\s/g = every space),
+  // then check the number with phonePattern
+  let phoneNumber = phone.value.replace(/\s/g, "");
+
+  if (phoneNumber !== "" && !phonePattern.test(phoneNumber)) {
+    showError(phone, "Please enter a Kosovo mobile number, e.g. 044 123 456.");
     isValid = false;
   } else {
     clearError(phone);

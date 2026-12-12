@@ -1,0 +1,189 @@
+
+html.dark {
+  --ink: #E8EFEA;       /* main text: almost white */
+  --muted: #A9B7AE;     /* second text: soft grey-green */
+  --cream: #121A15;     /* page background: very dark green */
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+html.dark body {
+  background: #121A15;
+  color: #E8EFEA;
+}
+
+/* ---------- Text ---------- */
+html.dark h1,
+html.dark h2,
+html.dark h3,
+html.dark h4,
+html.dark strong,
+html.dark label { color: #E8EFEA; }
+
+html.dark p,
+html.dark li,
+html.dark .optional,
+html.dark .slot-time span,
+html.dark .hero-facts span { color: #A9B7AE; }
+
+/* Green text is made brighter so it is easy to read on dark */
+html.dark .eyebrow,
+html.dark [class$="-label"],
+html.dark h1 span,
+html.dark h2 span,
+html.dark .class-meta,
+html.dark .principle .num,
+html.dark .hero-facts strong,
+html.dark .small-link,
+html.dark .auth-switch a,
+html.dark .spots,
+html.dark .p-row:hover h3,
+html.dark .p-row:hover .p-no,
+html.dark .info-card a:hover { color: #8FC2A0; }
+
+/* Schedule colour key + empty intensity dots */
+html.dark .legend { color: #E8EFEA; }
+html.dark .dots i { background: #2E3D34; }
+html.dark .dots i.on { background: #8FC2A0; }
+
+/* ---------- Menu ---------- */
+html.dark header { background: rgba(18, 26, 21, 0.92); }
+html.dark header.scrolled { box-shadow: 0 2px 20px rgba(0, 0, 0, 0.4); }
+html.dark .logo { color: #E8EFEA; }
+html.dark .logo-tagline { color: #8FC2A0; }
+html.dark .nav-links a::after { background: #8FC2A0; }
+html.dark .menu-toggle span { background: #E8EFEA; }
+
+/* ---------- Sections ---------- */
+html.dark .benefits,
+html.dark .contact-section,
+html.dark .classes-section { background: #18221C; }
+
+html.dark .schedule-top,
+html.dark .schedule-section,
+html.dark .classes-hero,
+html.dark .contact-top,
+html.dark .auth-section,
+html.dark .principles-simple { background: #121A15; }
+
+html.dark .cta,
+html.dark .classes-cta,
+html.dark .schedule-cta { background: #1E2E24; }
+
+html.dark footer { background: #0B110D; }
+
+/* ---------- Cards and boxes ---------- */
+html.dark .class-card,
+html.dark .class-item,
+html.dark .price-card,
+html.dark .level-card,
+html.dark .principle,
+html.dark .form-card,
+html.dark .info-card,
+html.dark .auth-card,
+html.dark .slot,
+html.dark .faq-item,
+html.dark .badge,
+html.dark .hero-badge { background: #1E2823; }
+
+html.dark .price-card.featured { background: #2F5D3A; }
+
+/* Round icon backgrounds */
+html.dark .benefit-icon,
+html.dark .info-icon,
+html.dark .level-num { background: #2A3B31; }
+
+html.dark .benefit-icon svg,
+html.dark .info-icon svg { stroke: #8FC2A0; }
+
+html.dark .level-num { color: #8FC2A0; }
+
+/* Thin lines */
+html.dark .details li,
+html.dark .p-list,
+html.dark .p-row,
+html.dark .hero-facts { border-color: #2E3D34; }
+
+/* ---------- Buttons ---------- */
+html.dark .btn-outline,
+html.dark .filter-btn { color: #8FC2A0; border-color: #4A7C59; }
+
+html.dark .filter-btn.active,
+html.dark .filter-btn:hover { color: #FFFFFF; }
+
+html.dark .quick-link,
+html.dark .day-tab {
+  background: #1E2823;
+  border-color: #2E3D34;
+  color: #8FC2A0;
+}
+html.dark .quick-link:hover,
+html.dark .day-tab.active { background: #4A7C59; border-color: #4A7C59; color: #FFFFFF; }
+
+html.dark .slot-btn.disabled { background: #2A332E; color: #8A968F; }
+html.dark .another-btn { color: #8FC2A0; }
+
+/* ---------- Forms ---------- */
+html.dark .field input,
+html.dark .field select,
+html.dark .field textarea {
+  background: #141D18;
+  border-color: #2E3D34;
+  color: #E8EFEA;
+}
+
+html.dark .field input::placeholder,
+html.dark .field textarea::placeholder { color: #7D8C83; }
+
+html.dark .field input:focus,
+html.dark .field select:focus,
+html.dark .field textarea:focus { border-color: #8FC2A0; }
+
+html.dark .error { color: #FF8A7A; }
+html.dark .toggle-password { background: #2A3B31; color: #8FC2A0; }
+html.dark .auth-success { background: #2A3B31; color: #CFE6D6; }
+html.dark .checkbox span { color: #A9B7AE; }
+
+/* Login page */
+html.dark .auth-split { background: #121A15; }
+html.dark .auth-quote { color: #FFFFFF; }
+html.dark .auth-quote-by { color: #A9C8B2; }
+
+/* ---------- Phone menu ---------- */
+@media (max-width: 700px) {
+  html.dark .nav-links { background: #121A15; }
+}
+
+/* =========================================================
+   THE MOON / SUN BUTTON (shown in light and dark mode)
+   ========================================================= */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-left: 24px;
+  border: 2px solid #DCE9DF;
+  border-radius: 50%;
+  background: transparent;
+  color: #2F5D3A;
+  cursor: pointer;
+  transition: background 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover { border-color: #4A7C59; }
+.theme-toggle svg { width: 20px; height: 20px; }
+
+/* Light mode shows the moon, dark mode shows the sun */
+.theme-toggle .icon-sun { display: none; }
+html.dark .theme-toggle .icon-sun { display: block; }
+html.dark .theme-toggle .icon-moon { display: none; }
+
+html.dark .theme-toggle { border-color: #2E3D34; color: #F2D58A; }
+html.dark .theme-toggle:hover { border-color: #F2D58A; }
+
+/* Keep the menu links on the right, then the button */
+.nav-links { margin-left: auto; }
+
+@media (max-width: 700px) {
+  .theme-toggle { margin-left: auto; margin-right: 10px; }
+}

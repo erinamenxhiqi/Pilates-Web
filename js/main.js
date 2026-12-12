@@ -1,4 +1,4 @@
-document.documentElement.className = "js";
+document.documentElement.classList.add("js");
 
 
 // 1. Mobile menu 
